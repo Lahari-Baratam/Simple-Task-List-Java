@@ -1,7 +1,6 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// Developed as part of Slashmark Java Internship Task
 // Simple Task List Application
 // Features: Add, Remove, List, Mark Complete
 
